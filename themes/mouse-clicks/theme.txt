@@ -1,0 +1,3 @@
+Mouse clicks
+Mouse clicks for moving around, a double click for activating, and an old typewriter for typing, with its bell for a new line.
+Sounds from freesound.org under CC0: mouse clicks by Masgame, Pixeliota, florianreichelt, pbimal, HunteR4708 and Breviceps; typewriter by cabled_mess, yottasounds, moodyfingers and ramsamba.

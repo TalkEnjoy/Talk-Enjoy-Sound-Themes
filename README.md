@@ -19,6 +19,7 @@ Each theme has its own licence. You can find it in the theme's description, in `
 | Theme | Licence | Authors |
 |---|---|---|
 | Mechanical keyboard | CC0 1.0 | StavSounds, Sadiquecat, UberBosser (freesound.org) |
+| Mouse clicks | CC0 1.0 | Masgame, Pixeliota, florianreichelt, pbimal, HunteR4708, Breviceps, cabled_mess, yottasounds, moodyfingers, ramsamba (freesound.org) |
 
 ## How to make a theme
 

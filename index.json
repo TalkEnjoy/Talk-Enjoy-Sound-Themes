@@ -16,6 +16,29 @@
       "size": 318690,
       "sha256": "ab8c1f15959c169da67abc0579298f8e96162a277837214da7ccfb6cc30d5031",
       "url": "https://raw.githubusercontent.com/TalkEnjoy/Talk-Enjoy-Sound-Themes/main/zips/mechanical.zip"
+    },
+    {
+      "id": "mouse-clicks",
+      "name": "Mouse clicks",
+      "description": "Mouse clicks for moving around, a double click for activating, and an old typewriter for typing, with its bell for a new line.\nSounds from freesound.org under CC0: mouse clicks by Masgame, Pixeliota, florianreichelt, pbimal, HunteR4708 and Breviceps; typewriter by cabled_mess, yottasounds, moodyfingers and ramsamba.",
+      "license": "CC0 1.0",
+      "authors": [
+        "Masgame",
+        "Pixeliota",
+        "florianreichelt",
+        "pbimal",
+        "HunteR4708",
+        "Breviceps",
+        "cabled_mess",
+        "yottasounds",
+        "moodyfingers",
+        "ramsamba"
+      ],
+      "source": "https://freesound.org",
+      "version": 1,
+      "size": 214464,
+      "sha256": "ee7cdebbe70b1cdb8a80d00187d07cd2bdcdb5107a04ece8d03f12bc45f31a5c",
+      "url": "https://raw.githubusercontent.com/TalkEnjoy/Talk-Enjoy-Sound-Themes/main/zips/mouse-clicks.zip"
     }
   ]
 }
