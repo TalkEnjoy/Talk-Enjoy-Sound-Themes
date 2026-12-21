@@ -97,7 +97,7 @@ def main():
         if stale.stem not in {t["id"] for t in themes}:
             stale.unlink()
             print(f"{stale.name}: removed")
-    INDEX.write_text(json.dumps({"format": 1, "themes": themes}, indent=2, ensure_ascii=False) + "\n", "utf-8")
+    INDEX.write_text(json.dumps({"format": 1, "themes": themes}, indent=2, ensure_ascii=False) + "\n", "utf-8", newline="\n")
 
 
 if __name__ == "__main__":
