@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "themes": [
+    {
+      "id": "mechanical",
+      "name": "Mechanical keyboard",
+      "description": "Clicky keys for typing, soft keys for moving around.\nSounds from freesound.org under CC0: Keyboard pack by StavSounds; Keychron K10 and Fujitsu keyboard by Sadiquecat; keyboard keys by UberBosser.",
+      "license": "CC0 1.0",
+      "authors": [
+        "StavSounds",
+        "Sadiquecat",
+        "UberBosser"
+      ],
+      "source": "https://freesound.org",
+      "version": 1,
+      "size": 318690,
+      "sha256": "ab8c1f15959c169da67abc0579298f8e96162a277837214da7ccfb6cc30d5031",
+      "url": "https://raw.githubusercontent.com/TalkEnjoy/Talk-Enjoy-Sound-Themes/main/zips/mechanical.zip"
+    }
+  ]
+}
