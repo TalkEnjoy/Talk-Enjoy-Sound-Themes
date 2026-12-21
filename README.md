@@ -1,127 +1,232 @@
 # Talk Enjoy Sound Themes
 
-Sound themes for [Talk Enjoy](https://play.google.com/store/apps/details?id=io.github.darkomilosevic86.talkenjoy), the Android screen reader. Sound themes are part of Talk Enjoy Pro.
+**Change how your screen reader sounds.** This repository holds the sound themes for [Talk Enjoy](https://play.google.com/store/apps/details?id=io.github.darkomilosevic86.talkenjoy), the Android screen reader. A sound theme replaces Talk Enjoy's sounds: moving between items, activating, opening a window and typing. Give your phone the click of a mechanical keyboard, a mouse, an old typewriter, or sounds you recorded yourself.
 
-[Srpski je ispod.](#srpski)
+Sound themes are part of **Talk Enjoy Pro**.
 
-## For users
-
-You don't need to download anything from this page. Open **Talk Enjoy Settings → Sounds → Sound theme**. The list there includes every theme from this repository. When you choose a theme that is not on your phone yet, Talk Enjoy downloads it, checks it and turns it on. When a theme here gets a newer version, the theme's options in Talk Enjoy offer an update.
-
-Talk Enjoy connects to GitHub only while that screen is open. It reads `index.json` and then downloads the theme you choose. Nothing else is sent.
-
-You can also download a ZIP file from the `zips` folder and import it on the phone: **Sound theme → Import a theme from a ZIP file**.
-
-## Licences
-
-Each theme has its own licence. You can find it in the theme's description, in `themes/<id>/about.json` and in `index.json`. Every sound in this repository can be shared: we accept only CC0 or CC BY sounds, never "non-commercial" ones.
-
-| Theme | Licence | Authors |
-|---|---|---|
-| Mechanical keyboard | CC0 1.0 | StavSounds, Sadiquecat, UberBosser (freesound.org) |
-| Mouse clicks | CC0 1.0 | Masgame, Pixeliota, florianreichelt, pbimal, HunteR4708, Breviceps, cabled_mess, yottasounds, moodyfingers, ramsamba (freesound.org) |
-
-## How to make a theme
-
-The easiest way is on the phone: **Sound theme → New theme**, then choose a sound file for each event. **Export to a ZIP file** turns it into a file you can share.
-
-To make a theme on a computer:
-
-1. Make a folder.
-2. Put a text file named `theme.txt` in it. The first line is the theme's name; the lines after it are the description. Name the authors and licences of the sounds there.
-3. Put the sounds in it, each named after its event (see below), for example `focus.ogg`. For several sounds of one event, add a number: `key_1.ogg`, `key_2.ogg` … Talk Enjoy plays them at random.
-4. Compress the folder into a ZIP file and import it on the phone.
-
-Sounds can be OGG, WAV, MP3, M4A, AAC, FLAC or Opus. Keep them short: Talk Enjoy plays up to 3 seconds, at most 2 MB a file and 30 MB a theme. Talk Enjoy cuts silence at the start and makes all sounds equally loud. An event without a sound keeps Talk Enjoy's own.
-
-### File names of the events
-
-| File | Event |
-|---|---|
-| `focus` | Focus on an item |
-| `focus_actionable` | Focus on a button or link |
-| `activate` | Activating an item |
-| `window` | New screen or window |
-| `scroll` | Scrolling |
-| `boundary` | End of the screen or list |
-| `empty` | Nothing under the finger |
-| `actions` | Actions available |
-| `rotor` | Rotor |
-| `key` | Key typed (no Talk Enjoy sound) |
-| `key_space` | Space typed (no Talk Enjoy sound) |
-| `key_enter` | New line typed (no Talk Enjoy sound) |
-| `key_delete` | Character deleted (no Talk Enjoy sound) |
-| `keyboard_shown` | Keyboard shown |
-| `keyboard_hidden` | Keyboard hidden |
-| `read_end` | Reading finished |
-| `passthrough` | Touch goes to the app |
-| `edge_step_1` | Edge gesture, first step |
-| `edge_step_2` | Edge gesture, second step |
-| `edge_back` | Edge gesture, step back |
-| `edge_cancel` | Edge gesture cancelled |
-| `menu_item` | Edge menu item |
-| `unknown` | Not recognized |
-| `error` | Error |
-| `on` | Turned on |
-| `off` | Turned off |
-
-In Talk Enjoy, **Sound theme → How to make a theme** shows this list in your language.
-
-## Sending a theme to this repository
-
-Open an issue or a pull request with your theme folder: `theme.txt`, the sounds and `about.json`:
-
-```json
-{
-  "license": "CC0 1.0",
-  "authors": ["Your name"],
-  "source": "https://freesound.org"
-}
-```
-
-The folder name is the theme's id: lower-case letters, digits and `-`. Use only sounds you made yourself or whose licence lets anyone share them (CC0, CC BY). Name every author.
-
-## For the maintainer
-
-After you add or change a theme in `themes/`, run:
-
-```
-python tools/publish.py
-```
-
-It builds `zips/<id>.zip` and `index.json` (size, sha256 and url of each ZIP). A changed theme gets a new version, and Talk Enjoy offers it as an update. Then commit and push.
+> This guide is in English only. To read it in your language, paste it into a translator or an AI assistant such as Gemini or ChatGPT.
 
 ---
 
-## Srpski
+## Contents
 
-### Za korisnike
+- [Themes](#themes)
+- [Using a theme](#using-a-theme)
+- [Making your own theme](#making-your-own-theme)
+  - [On the phone](#on-the-phone)
+  - [On a computer](#on-a-computer)
+  - [File names of the events](#file-names-of-the-events)
+  - [Sound tips](#sound-tips)
+- [Licences: what sounds you may use](#licences-what-sounds-you-may-use)
+- [Adding your theme to this repository](#adding-your-theme-to-this-repository)
+- [How it works](#how-it-works)
+- [Privacy](#privacy)
+- [Questions](#questions)
+- [For the maintainer](#for-the-maintainer)
 
-Sa ove stranice ne morate ništa da preuzimate. Otvorite **Talk Enjoy podešavanja → Zvukovi → Zvučna tema**. Tamo su na listi sve teme iz ovog repozitorijuma. Kad izaberete temu koje još nema na telefonu, Talk Enjoy je preuzme, proveri i uključi. Kad tema ovde dobije novu verziju, Talk Enjoy u opcijama te teme ponudi ažuriranje.
+---
 
-Talk Enjoy se povezuje sa GitHub-om samo dok je taj ekran otvoren. Čita `index.json`, a zatim preuzima temu koju izaberete. Ništa drugo se ne šalje.
+## Themes
 
-Možete i da preuzmete ZIP fajl iz fascikle `zips` i uvezete ga na telefonu: **Zvučna tema → Uvezi temu iz ZIP fajla**.
+| Theme | What it sounds like | Licence | Sounds by |
+|---|---|---|---|
+| **Mechanical keyboard** | Soft keys for moving around, clicky mechanical keys for typing. | CC0 1.0 | StavSounds, Sadiquecat, UberBosser |
+| **Mouse clicks** | Mouse clicks for moving around, a double click for activating, an old typewriter for typing, with its bell for a new line. | CC0 1.0 | Masgame, Pixeliota, florianreichelt, pbimal, HunteR4708, Breviceps, cabled_mess, yottasounds, moodyfingers, ramsamba |
 
-### Licence
+All sounds come from [freesound.org](https://freesound.org). Want to add a theme? See [Adding your theme to this repository](#adding-your-theme-to-this-repository).
 
-Svaka tema ima svoju licencu. Piše u opisu teme, u `themes/<id>/about.json` i u `index.json`. Svi zvukovi ovde smeju da se dele: primamo samo zvukove pod CC0 ili CC BY licencom, nikad „nekomercijalne“.
+## Using a theme
 
-### Kako napraviti temu
+You don't need to download anything from this page.
 
-Najlakše je na telefonu: **Zvučna tema → Nova tema**, pa za svaki događaj izaberite zvučni fajl. **Izvezi u ZIP fajl** od nje napravi fajl koji možete da podelite.
+1. Open **Talk Enjoy Settings → Sounds → Sound theme**.
+2. Choose a theme from the list. Themes that are not on your phone yet say so, with their size.
+3. Talk Enjoy downloads the theme, checks it and turns it on. This takes a few seconds.
 
-Na računaru:
+Once downloaded, a theme works without the internet, even before you unlock the phone after a restart.
 
-1. Napravite fasciklu.
-2. U nju stavite tekstualni fajl `theme.txt`. U prvom redu je naziv teme, a u sledećim opis. U opisu navedite autore zvukova i licence.
-3. U nju stavite zvukove, svaki nazvan po svom događaju (tabela iznad), na primer `focus.ogg`. Za više zvukova jednog događaja dodajte broj: `key_1.ogg`, `key_2.ogg` … Talk Enjoy ih pušta nasumično.
-4. Spakujte fasciklu u ZIP fajl i uvezite ga na telefonu.
+- **Updates:** when a theme gets a new version here, Talk Enjoy shows *A new version is available*. Choose **Update the theme**.
+- **Freeing space:** **Remove from the phone** deletes a downloaded theme. It stays in the list, and you can download it again at any time.
+- **Changing a theme:** themes from this repository cannot be changed. Choose **Make a copy to change**, and the copy is yours to edit.
 
-Zvukovi mogu biti OGG, WAV, MP3, M4A, AAC, FLAC ili Opus. Neka budu kratki: Talk Enjoy pušta najviše 3 sekunde, do 2 MB po fajlu i 30 MB po temi. Talk Enjoy odseca tišinu na početku i izjednačava jačinu svih zvukova. Događaj bez zvuka zadržava zvuk Talk Enjoy-a.
+You can also download a ZIP file from the [`zips`](zips) folder yourself and import it: **Sound theme → Import a theme from a ZIP file**.
 
-Spisak naziva fajlova na srpskom je u Talk Enjoy-u: **Zvučna tema → Kako se pravi tema**.
+## Making your own theme
 
-### Slanje teme u ovaj repozitorijum
+### On the phone
 
-Otvorite issue ili pull request sa fasciklom teme: `theme.txt`, zvuci i `about.json` (primer iznad). Naziv fascikle je id teme: mala slova, cifre i `-`. Koristite samo zvukove koje ste sami napravili ili čija licenca svima dozvoljava deljenje (CC0, CC BY). Navedite svakog autora.
+This is the easiest way, and you don't need a computer.
+
+1. **Sound theme → New theme.**
+2. Type a name (required) and a description (optional). Name the authors of the sounds in the description.
+3. Open an event, for example *Focus on an item*, and choose **Choose sound files**. Choose one file, or several to have them played at random.
+4. Repeat for every event you want to change. Events without a sound keep Talk Enjoy's own.
+
+To start from an existing theme, choose it, then **Make a copy to change**.
+
+To share your theme, choose **Export to a ZIP file**.
+
+### On a computer
+
+A theme is a plain ZIP file, so you don't need any special tool.
+
+1. Make a folder.
+2. Put a text file named `theme.txt` in it:
+   - **first line:** the theme's name (required);
+   - **next lines:** the description, with the authors and licences of the sounds.
+
+   ```
+   Rainy day
+   Soft raindrops for moving around and wooden knocks for typing.
+   Sounds from freesound.org under CC0 by Jane and John.
+   ```
+
+3. Add the sounds, each named after its event (see the table below), for example `focus.ogg` or `key_enter.wav`.
+4. **Several sounds for one event:** add a number, such as `key_1.ogg`, `key_2.ogg`, `key_3.ogg`. Talk Enjoy plays them at random and never the same one twice in a row. This makes typing sound natural.
+5. Compress the folder into a ZIP file, copy it to the phone and choose **Sound theme → Import a theme from a ZIP file**.
+
+```
+rainy-day.zip
+├── theme.txt
+├── focus_1.ogg
+├── focus_2.ogg
+├── activate.ogg
+├── key_1.ogg
+├── key_2.ogg
+├── key_space.ogg
+└── key_enter.ogg
+```
+
+Folders inside the ZIP are ignored, and so are files Talk Enjoy doesn't know. File names may also use spaces, dashes or brackets: `key 2.ogg` and `key (2).ogg` work too.
+
+### File names of the events
+
+| File name | Event | Talk Enjoy's own sound |
+|---|---|---|
+| `focus` | Focus on an item | yes |
+| `focus_actionable` | Focus on a button or link | yes |
+| `activate` | Activating an item | yes |
+| `window` | New screen or window | yes |
+| `scroll` | Scrolling | yes |
+| `boundary` | End of the screen or list | yes |
+| `empty` | Nothing under the finger | yes |
+| `actions` | Actions available | yes |
+| `rotor` | Rotor | yes |
+| `key` | Key typed | **none**, only themes give it one |
+| `key_space` | Space typed | **none** |
+| `key_enter` | New line typed | **none** |
+| `key_delete` | Character deleted | **none** |
+| `keyboard_shown` | Keyboard shown | yes |
+| `keyboard_hidden` | Keyboard hidden | yes |
+| `read_end` | Reading finished | yes |
+| `passthrough` | Touch goes to the app | yes |
+| `edge_step_1` | Edge gesture, first step | yes |
+| `edge_step_2` | Edge gesture, second step | yes |
+| `edge_back` | Edge gesture, step back | yes |
+| `edge_cancel` | Edge gesture cancelled | yes |
+| `menu_item` | Edge menu item | yes |
+| `unknown` | Not recognized | yes |
+| `error` | Error | yes |
+| `on` | Turned on | yes |
+| `off` | Turned off | yes |
+
+In Talk Enjoy, **Sound theme → How to make a theme** shows this list too, in the app's language.
+
+### Sound tips
+
+- **Formats:** OGG, WAV, MP3, M4A, AAC, FLAC or Opus. OGG is small and works best.
+- **Keep it short.** Navigation sounds work best under 0.2 seconds, because you hear them hundreds of times a day. Talk Enjoy plays at most 3 seconds of a sound.
+- **Limits:** up to 2 MB per file, 300 files and 30 MB per theme.
+- **You don't need to edit the sounds much.** Talk Enjoy cuts the silence at the start, mixes stereo to mono and makes all sounds equally loud.
+- **Typing:** give `key` 5 to 20 different strokes, so that fast typing doesn't sound like a machine gun. Give `key_space`, `key_enter` and `key_delete` their own sounds, so you can hear what you typed.
+- **Focus versus buttons:** make `focus_actionable` clearly different from `focus`, so you can tell a button from plain text by ear.
+- **Listen on the phone.** The theme's screen plays every event when you double tap it.
+
+## Licences: what sounds you may use
+
+Talk Enjoy Pro is paid, so every sound here must allow commercial use and sharing.
+
+| Licence | Allowed? |
+|---|---|
+| **CC0** (public domain) | ✅ Yes, the best choice |
+| **CC BY** (attribution) | ✅ Yes. Name the author in `theme.txt` and `about.json` |
+| **CC BY-NC** (non-commercial) | ❌ No |
+| **CC BY-SA**, sampling+, "all rights reserved", unknown | ❌ No |
+| Sounds you recorded or made yourself | ✅ Yes, under CC0 or CC BY |
+
+On [freesound.org](https://freesound.org), use the licence filter and choose **Creative Commons 0** or **Attribution**. Each theme lists its licence in its description, in `themes/<id>/about.json` and in `index.json`.
+
+## Adding your theme to this repository
+
+Themes added here appear in Talk Enjoy for everyone. To add yours:
+
+1. Make and test the theme on your phone.
+2. Fork this repository and add the folder `themes/<id>/`. The folder name is the theme's id: lower-case letters, digits and `-`, for example `rainy-day`.
+3. In the folder, put `theme.txt`, the sounds, and `about.json`:
+
+   ```json
+   {
+     "license": "CC0 1.0",
+     "authors": ["Jane", "John"],
+     "source": "https://freesound.org",
+     "freesound_ids": [123456, 234567]
+   }
+   ```
+
+   `freesound_ids` is optional, but it helps us check the licences.
+4. Open a pull request. Don't build the ZIP or edit `index.json`: the maintainer does that.
+
+Not on GitHub? Open an issue, or send the ZIP file exported from Talk Enjoy together with a note on where the sounds come from.
+
+A theme is accepted when:
+
+- every sound is CC0, CC BY or your own work, and every author is named;
+- the sounds are short and pleasant to hear many times a day;
+- the name is unique and the description says what the theme sounds like.
+
+## How it works
+
+```
+themes/<id>/         the theme's sounds, theme.txt and about.json (the source)
+zips/<id>.zip        the theme as Talk Enjoy downloads it
+index.json           the list of themes Talk Enjoy reads
+tools/publish.py     builds zips/ and index.json from themes/
+```
+
+Each entry in `index.json` gives the theme's id, name, description, licence, authors, version, size, SHA-256 and download URL. Talk Enjoy downloads the ZIP from `raw.githubusercontent.com` and checks its size and SHA-256 before it installs the theme. When a theme changes, its version goes up and Talk Enjoy offers the update.
+
+Theme names and descriptions are shown exactly as their authors wrote them. They are not translated.
+
+## Privacy
+
+Talk Enjoy connects to this repository only while **Settings → Sounds → Sound theme** is open. It reads `index.json` and downloads the themes you choose. It sends no account, no personal data and no usage data. GitHub, like any web server, sees the phone's IP address. Talk Enjoy never connects at start-up or in the background.
+
+## Questions
+
+**I don't hear any typing sound.**
+Talk Enjoy's own theme has no typing sound. Choose a theme that has one, such as Mechanical keyboard or Mouse clicks.
+
+**Does a theme change my keyboard's own key sound?**
+No. Gboard and other keyboards have their own sound setting, separate from Talk Enjoy.
+
+**The download failed.**
+Check the internet connection and choose the theme again. A download that doesn't match `index.json` exactly is thrown away, never installed.
+
+**Can I use a theme without Pro?**
+No. Without Pro, Talk Enjoy plays its own sounds.
+
+**Why English only?**
+One clear guide is easier to keep correct than 72 translations. Translators and AI assistants (Gemini, ChatGPT and others) translate it well.
+
+## For the maintainer
+
+After adding or changing a theme in `themes/`:
+
+```
+python tools/publish.py
+git add -A
+git commit -m "..."
+git push
+```
+
+`publish.py` checks each theme (name, licence, sizes, id), builds `zips/<id>.zip`, and writes `index.json`. The ZIPs are reproducible: a theme whose files did not change keeps its SHA-256 and its version, and a changed theme gets version + 1. A ZIP whose theme folder was removed is deleted.
